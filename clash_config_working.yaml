@@ -1,0 +1,22 @@
+# V2rayNg Configuration
+
+outbounds:
+  - protocol: "vmess"
+    settings:
+      vnext:
+        - address: "free.proxy.server"
+          port: 10086
+          users:
+            - id: "YOUR_UUID_HERE"
+              alterId: 64
+
+inbounds:
+  - port: 1080
+    protocol: "socks"
+    settings:
+      auth: "noauth"
+      udp: true
+      ip: "127.0.0.1"
+
+# Add additional settings or proxies as needed.
+# It's recommended to obtain UUIDs from a secure source rather than using public free proxies.
